@@ -1,0 +1,144 @@
+--------------------------------------------------------------------------------
+Codebook for Social Explorer report ID: R50045689
+--------------------------------------------------------------------------------
+
+Contents
+    - Table Summary
+    - Data Dictionary
+    - Citation and Use
+
+
+--------------------------------------------------------------------------------
+Table Summary
+--------------------------------------------------------------------------------
+ 
+Survey:           ACS 2023 (5-Year Estimates)
+Dataset:          Social Explorer Tables: ACS 2023 (5-Year Estimates)
+Tables:
+
+      1. Total Population
+         Universe:  Total Population
+         Name:      A00001
+         Variables:
+            A00001_001:   Total Population
+
+
+      2. Level of School by Type of School for Enrolled in School Population 3 Years and Over
+         Universe:  Population 3 Years and Over Enrolled in School
+         Name:      A12006
+         Variables:
+            A12006_001:   Population 3 Years and Over Enrolled in School
+            A12006_002:      Public School:
+            A12006_003:         Pre-School
+            A12006_004:         K-8
+            A12006_005:         9-12
+            A12006_006:         College
+            A12006_007:      Private School:
+            A12006_008:         Pre-School
+            A12006_009:         K-8
+            A12006_010:         9-12
+            A12006_011:         College
+
+
+      3. Median Gross Rent
+         Universe:  Renter-occupied housing units paying cash rent
+         Name:      A18009
+         Variables:
+            A18009_001:   Median Gross Rent
+
+
+
+
+
+ 
+ 
+ 
+--------------------------------------------------------------------------------
+Data Dictionary
+--------------------------------------------------------------------------------
+ 
+Variables 
+      Geo__geoid_:    FIPS
+      Geo_qname:      Qualified Area Name
+      Geo_STUSAB:     State Postal Abbreviation
+      Geo_SUMLEV:     Summary Level
+      Geo_GEOCOMP:    Geographic Component
+      Geo_US:         US
+      Geo_REGION:     Census Region
+      Geo_DIVISION:   Census Division
+      Geo_STATE:      State (FIPS Code)
+      Geo_COUNTY:     County of current residence
+      Geo_COUSUB:     County Subdivision (FIPS)
+      Geo_PLACE:      Place (FIPS Code)
+      Geo_TRACT:      Census Tract
+      Geo_BLKGRP:     Block Group
+      Geo_CONCIT:     Consolidated City
+      Geo_AIANHH:     American Indian Area/Alaska Native Area/ Hawaiian Home Land (Census)
+      Geo_AIANHHFP:   American Indian Area/Alaska Native Area/ Hawaiian Home Land (FIPS)
+      Geo_AIHHTLI:    American Indian Trust Land/Hawaiian Home Land Indicator
+      Geo_AITS:       American Indian Tribal Subdivision (FIPS)
+      Geo_ANRC:       Alaska Native Regional Corporation (FIPS)
+      Geo_CBSA:       Metropolitan and Micropolitan Statistical Area
+      Geo_CSA:        Combined Statistical Area
+      Geo_METDIV:     Metropolitan Statistical Area-Metropolitan Division
+      Geo_MACC:       Metropolitan Area Central City
+      Geo_MEMI:       Metropolitan/Micropolitan Indicator Flag
+      Geo_NECTA:      New England City and Town Area
+      Geo_CNECTA:     New England City and Town Combined Statistical Area
+      Geo_NECTADIV:   New England City and Town Area Division
+      Geo_UA:         Urban Area
+      Geo_CDCURR:     Current Congressional District ***
+      Geo_SLDU:       State Legislative District Upper
+      Geo_SLDL:       State Legislative District Lower
+      Geo_ZCTA3:      ZIP Code Tabulation Area (3-digit)
+      Geo_ZCTA5:      5-digit ZIP Code Tabulation Area
+      Geo_SUBMCD:     Subminor Civil Division (FIPS)
+      Geo_SDELM:      State-School District (Elementary)
+      Geo_SDSEC:      State-School District (Secondary)
+      Geo_SDUNI:      State-School District (Unified)
+      Geo_UR:         Urban/Rural
+      Geo_PCI:        Principal City Indicator
+      Geo_PUMA5:      Public Use Microdata Area – 5% File
+      Geo_GEO_ID:     Geographic Identifier
+      Geo_NAME:       Area Name
+      Geo_BTTR:       Tribal Tract
+      Geo_BTBG:       Tribal Block Group
+      Geo_PLACESE:    Place (State FIPS + Place FIPS)
+      SE_A00001_001:  Total Population
+      SE_A12006_001:  Population 3 Years and Over Enrolled in School
+      SE_A12006_002:  Population 3 Years and Over Enrolled in School: Public School
+      SE_A12006_003:  Population 3 Years and Over Enrolled in School: Public School: Pre-School
+      SE_A12006_004:  Population 3 Years and Over Enrolled in School: Public School: K-8
+      SE_A12006_005:  Population 3 Years and Over Enrolled in School: Public School: 9-12
+      SE_A12006_006:  Population 3 Years and Over Enrolled in School: Public School: College
+      SE_A12006_007:  Population 3 Years and Over Enrolled in School: Private School
+      SE_A12006_008:  Population 3 Years and Over Enrolled in School: Private School: Pre-School
+      SE_A12006_009:  Population 3 Years and Over Enrolled in School: Private School: K-8
+      SE_A12006_010:  Population 3 Years and Over Enrolled in School: Private School: 9-12
+      SE_A12006_011:  Population 3 Years and Over Enrolled in School: Private School: College
+      SE_A18009_001:  Median Gross Rent
+
+
+
+
+--------------------------------------------------------------------------------
+Citation and Use of Data
+--------------------------------------------------------------------------------
+ 
+All persons are granted a limited license to use this documentation and the
+accompanying data, subject to the following conditions:
+
+* Publications and research reports employing the data
+  must cite it appropriately. The citation should include the following:
+
+	  www.socialexplorer.com
+	  New York City, NY: Social Explorer 2025
+
+
+* Citations should also include the URL for this report.
+
+If you have any questions contact info@socialexplorer.com
+ 
+--------------------------------------------------------------------------------
+Compiler version: 2.2.9.0
+Last compiled on: 2025-06-10 09:02:39Z

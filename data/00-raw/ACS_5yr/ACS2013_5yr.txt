@@ -1,0 +1,117 @@
+--------------------------------------------------------------------------------
+Codebook for Social Explorer report ID: R50045861
+--------------------------------------------------------------------------------
+
+Contents
+    - Table Summary
+    - Data Dictionary
+    - Citation and Use
+
+
+--------------------------------------------------------------------------------
+Table Summary
+--------------------------------------------------------------------------------
+ 
+Survey:           ACS 2013 (5-Year Estimates)
+Dataset:          Social Explorer Tables:  ACS 2013 (5-Year Estimates)
+Tables:
+
+      1. Total Population
+         Universe:  Total Population
+         Name:      A00001
+         Variables:
+            A00001_001:   Total Population
+
+
+
+
+
+ 
+ 
+ 
+--------------------------------------------------------------------------------
+Data Dictionary
+--------------------------------------------------------------------------------
+ 
+Variables 
+      Geo_FIPS:       FIPS
+      Geo_GEOID:      Geographic Identifier
+      Geo_NAME:       Name of Area
+      Geo_QName:      Qualifying Name
+      Geo_STUSAB:     State/U.S.-Abbreviation (USPS)
+      Geo_SUMLEV:     Summary Level
+      Geo_GEOCOMP:    Geographic Component
+      Geo_FILEID:     File Identification
+      Geo_LOGRECNO:   Logical Record Number
+      Geo_US:         US
+      Geo_REGION:     Region
+      Geo_DIVISION:   Division
+      Geo_STATECE:    State (Census Code)
+      Geo_STATE:      State (FIPS)
+      Geo_COUNTY:     County
+      Geo_COUSUB:     County Subdivision (FIPS)
+      Geo_PLACE:      Place (FIPS Code)
+      Geo_PLACESE:    Place (State FIPS + Place FIPS)
+      Geo_TRACT:      Census Tract
+      Geo_BLKGRP:     Block Group
+      Geo_CONCIT:     Consolidated City
+      Geo_AIANHH:     American Indian Area/Alaska Native Area/Hawaiian Home Land (Census)
+      Geo_AIANHHFP:   American Indian Area/Alaska Native Area/Hawaiian Home Land (FIPS)
+      Geo_AIHHTLI:    American Indian Trust Land/Hawaiian Home Land Indicator
+      Geo_AITSCE:     American Indian Tribal Subdivision (Census)
+      Geo_AITS:       American Indian Tribal Subdivision (FIPS)
+      Geo_ANRC:       Alaska Native Regional Corporation (FIPS)
+      Geo_CBSA:       Metropolitan and Micropolitan Statistical Area
+      Geo_CSA:        Combined Statistical Area
+      Geo_METDIV:     Metropolitan Division
+      Geo_MACC:       Metropolitan Area Central City
+      Geo_MEMI:       Metropolitan/Micropolitan Indicator Flag
+      Geo_NECTA:      New England City and Town Combined Statistical Area
+      Geo_CNECTA:     New England City and Town Area
+      Geo_NECTADIV:   New England City and Town Area Division
+      Geo_UA:         Urban Area
+      Geo_UACP:       Urban Area Central Place
+      Geo_CDCURR:     Current Congressional District ***
+      Geo_SLDU:       State Legislative District Upper
+      Geo_SLDL:       State Legislative District Lower
+      Geo_VTD:        Voting District
+      Geo_ZCTA3:      ZIP Code Tabulation Area (3-digit)
+      Geo_ZCTA5:      ZIP Code Tabulation Area (5-digit)
+      Geo_SUBMCD:     Subbarrio (FIPS)
+      Geo_SDELM:      School District (Elementary)
+      Geo_SDSEC:      School District (Secondary)
+      Geo_SDUNI:      School District (Unified)
+      Geo_UR:         Urban/Rural
+      Geo_PCI:        Principal City Indicator
+      Geo_TAZ:        Traffic Analysis Zone
+      Geo_UGA:        Urban Growth Area
+      Geo_BTTR:       Tribal Tract
+      Geo_BTBG:       Tribal Block Group
+      Geo_PUMA5:      Public Use Microdata Area - 5% File
+      Geo_PUMA1:      Public Use Microdata Area - 1% File
+      SE_A00001_001:  Total Population
+
+
+
+
+--------------------------------------------------------------------------------
+Citation and Use of Data
+--------------------------------------------------------------------------------
+ 
+All persons are granted a limited license to use this documentation and the
+accompanying data, subject to the following conditions:
+
+* Publications and research reports employing the data
+  must cite it appropriately. The citation should include the following:
+
+	  www.socialexplorer.com
+	  New York City, NY: Social Explorer 2025
+
+
+* Citations should also include the URL for this report.
+
+If you have any questions contact info@socialexplorer.com
+ 
+--------------------------------------------------------------------------------
+Compiler version: 2.2.8.0
+Last compiled on: 2025-05-21 17:29:12Z
